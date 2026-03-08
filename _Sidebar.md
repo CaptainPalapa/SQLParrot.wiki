@@ -2,6 +2,13 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[Usage-Guide]]
+- [[Understanding-Snapshots]]
+- [[Features]]
+- [[Examples]]
+- [[FAQ]]
+- [[Desktop-App]]
+- [[Troubleshooting]]
 
 ### Deployment
   - [[Deployment/Docker/Quick-Start]]
@@ -13,12 +20,7 @@
 ### Configuration
   - [[Configuration/Overview]]
   - [[Configuration/Profiles/Simple-Approach]]
-    - [[Configuration/Profiles/Simple-Approach]]
-    - [[Configuration/Profiles/Environment-Variables]]
-    - [[Configuration/Profiles/Multiple-Profiles]]
+  - [[Configuration/Profiles/Environment-Variables]]
+  - [[Configuration/Profiles/Multiple-Profiles]]
   - [[Configuration/Environment-Variables]]
   - [[Configuration/SQL-Server-Permissions]]
-
-- [[Features]]
-- [[Examples]]
-- [[FAQ]]
