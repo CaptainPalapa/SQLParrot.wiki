@@ -2,6 +2,8 @@
 
 A modern tool for managing SQL Server database snapshots with a clean UI and flexible deployment options.
 
+![SQL Parrot dashboard](images/dashboard.png)
+
 ## What is SQL Parrot?
 
 SQL Parrot helps you **create, manage, and restore** SQL Server database snapshots. Use it to:
