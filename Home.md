@@ -4,6 +4,14 @@ A modern tool for managing SQL Server database snapshots with a clean UI and fle
 
 ![SQL Parrot dashboard](images/dashboard.png)
 
+| [![Dashboard](images/dashboard.png)](images/dashboard.png) | [![Dashboard with groups](images/dashboard-groups.png)](images/dashboard-groups.png) | [![Profiles](images/profiles.png)](images/profiles.png) | [![Settings](images/settings.png)](images/settings.png) |
+|:---:|:---:|:---:|:---:|
+| *Initial view* | *Groups and snapshots* | *Connection profiles* | *Settings* |
+
+| [![History](images/history.png)](images/history.png) | [![Theme browser](images/theme-browser.png)](images/theme-browser.png) | [![About](images/about.png)](images/about.png) |
+|:---:|:---:|:---:|
+| *Operation history* | *Themes* | *About* |
+
 ## What is SQL Parrot?
 
 SQL Parrot helps you **create, manage, and restore** SQL Server database snapshots. Use it to:
@@ -64,6 +72,7 @@ See [Features](Features) for the full list.
 - **[Configuration](Configuration/Overview)** – Profiles, environment variables, permissions
 - **[Deployment](Deployment/Docker/Quick-Start)** – Docker setup, persistence, troubleshooting
 - **[Desktop App](Desktop-App)** – Tauri app install, config, and behavior
+- **[Theme Browser](Theme-browser)** – Light/dark and accent themes
 - **[Troubleshooting](Troubleshooting)** – Common issues and recovery
 - **[FAQ](FAQ)** – Frequently asked questions
 

@@ -5,6 +5,7 @@
 - [[Usage-Guide]]
 - [[Understanding-Snapshots]]
 - [[Features]]
+- [[Theme-browser]]
 - [[Examples]]
 - [[FAQ]]
 - [[Desktop-App]]
